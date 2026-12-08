@@ -1,1 +1,106 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact</title>
+</head>
+<body>
+
+    <a href="#maincontent" class="skip">Skip to Content</a>
+
+    <nav>
+        <a href="index.html">Home</a> <span>|</span>
+        <a href="skills.html">Skills</a> <span>|</span>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main id="maincontent" tabindex="-1">
+
+        <h1>Contact</h1>
+
+        <div class="row1">
+
+            <div class="address">
+                <h2>Address</h2>
+                <p>
+                    Issaka Kabore<br>
+                    Syracuse University<br>
+                    Syracuse, NY 13244
+                </p>
+            </div>
+
+            <div class="links">
+                <h2>Contact Information</h2>
+
+                <a href="mailto:Iskabore@syr.edu">
+                    Email Issaka Kabore
+                </a>
+
+                <br>
+
+                <a href="https://www.linkedin.com/in/issakakabore/">
+                    <img src="../images/Linkedin.png"
+                         alt="Visit Issaka Kabore's LinkedIn profile">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="row2">
+
+            <div class="contact-form">
+
+                <h2>Contact Form</h2>
+
+                <form action="https://formspree.io/f/xaenyllg" method="post">
+
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+
+                    <fieldset>
+                        <legend>Reason for Contact:</legend>
+
+                        <input type="radio" id="school"
+                               name="reason" value="school">
+                        <label for="school">School</label>
+
+                        <input type="radio" id="work"
+                               name="reason" value="work">
+                        <label for="work">Work</label>
+                    </fieldset>
+
+                    <label for="message">Message:</label>
+
+                    <textarea id="message" name="message"
+                              rows="4" cols="50"></textarea>
+
+                    <br>
+
+                    <input type="submit" value="Send">
+
+                </form>
+
+            </div>
+
+            <div class="map">
+
+                <h2>Location</h2>
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Syracuse%20University&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                    title="Map of Syracuse University"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
+
