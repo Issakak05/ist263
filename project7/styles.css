@@ -375,4 +375,20 @@ footer a {
         transform: none;
     }
 }
+/* Final Image Layout Improvements */
+
+.hero-image img,
+.content-row figure img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media screen and (max-width: 768px) {
+    .hero-image img,
+    .content-row figure img {
+        max-height: 300px;
+    }
+}
 
